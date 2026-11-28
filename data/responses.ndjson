@@ -1,5 +1,8 @@
-{"id":"s1","at":8,"mail":"dispatch","recipient":"first@hotel.test","mx":"mx1.hotel.test","code":"accepted"}
-{"id":"s2","at":9,"mail":"dispatch","recipient":"third@hotel.test","mx":"mx1.hotel.test","code":"timeout"}
-{"id":"s3","at":10,"mail":"stock","recipient":"lab@school.test","mx":"mx.school.test","code":"accepted"}
-{"id":"s4","at":17,"mail":"dispatch","recipient":"third@hotel.test","mx":"mx1.hotel.test","code":"confirmed"}
-{"id":"s5","at":22,"mail":"dispatch","recipient":"second@college.test","mx":"mx.college.test","code":"temporary"}
+{"id":"s1","at":8,"mail":"dispatch","recipient":"first@hotel.test","mx":"mx1.hotel.test","code":"accepted","attempt":"tx1"}
+{"id":"s2","at":9,"mail":"dispatch","recipient":"third@hotel.test","mx":"mx1.hotel.test","code":"timeout","attempt":"tx1"}
+{"id":"s3","at":10,"mail":"stock","recipient":"lab@school.test","mx":"mx.school.test","code":"accepted","attempt":"tx2"}
+{"id":"s4","at":17,"mail":"dispatch","recipient":"third@hotel.test","mx":"mx1.hotel.test","code":"confirmed","attempt":"tx1"}
+{"id":"s5","at":22,"mail":"dispatch","recipient":"second@college.test","mx":"mx.college.test","code":"temporary","attempt":"tx3"}
+{"id":"s6","at":24,"mail":"dispatch","recipient":"second@college.test","mx":"mx.college.test","code":"timeout","attempt":"tx4"}
+{"id":"s7","at":25,"mail":"dispatch","recipient":"second@college.test","mx":"mx.college.test","code":"confirmed","attempt":"tx2"}
+{"id":"s8","at":26,"mail":"dispatch","recipient":"second@college.test","mx":"mx.college.test","code":"confirmed","attempt":"tx4"}

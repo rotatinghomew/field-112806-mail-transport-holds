@@ -1,0 +1,4 @@
+{"id":"tx1","at":7,"mail":"dispatch","transport":"k1","recipients":["first@hotel.test","third@hotel.test"]}
+{"id":"tx2","at":9,"mail":"stock","transport":"k4","recipients":["lab@school.test"]}
+{"id":"tx3","at":21,"mail":"dispatch","transport":"k6","recipients":["second@college.test"]}
+{"id":"tx4","at":23,"mail":"dispatch","transport":"k6","recipients":["second@college.test"]}

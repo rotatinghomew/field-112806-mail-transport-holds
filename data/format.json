@@ -45,12 +45,39 @@
       "mail",
       "recipient",
       "mx",
-      "code"
+      "code",
+      "attempt"
     ],
     "references": [
       [
         "mail",
         "mail",
+        false
+      ],
+      [
+        "attempt",
+        "attempts",
+        false
+      ]
+    ]
+  },
+  "attempts": {
+    "fields": [
+      "id",
+      "at",
+      "mail",
+      "transport",
+      "recipients"
+    ],
+    "references": [
+      [
+        "mail",
+        "mail",
+        false
+      ],
+      [
+        "transport",
+        "transport",
         false
       ]
     ]

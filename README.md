@@ -11,8 +11,9 @@
 
 - `data/mail.ndjson`。可用字段为 `id class recipients`。recipients 格式为模拟邮箱，只用于演练信封。
 - `data/rules.ndjson`。可用字段为 `id domain since protected allowed`。protected 为要求经验证 TLS 的类别，allowed 为策略准许的 MX 身份。
-- `data/dns.ndjson`。可用字段为 `id at domain mx preference`。preference 越小越优先。每次观测按名记录单个 MX。
+- `data/dns.ndjson`。可用字段为 `id at domain mx preference`。preference 越小越优先。同一 domain、at 下的记录组成同一次完整观测，下一次完整观测可移除先前的 MX。
 - `data/transport.ndjson`。可用字段为 `id at mx tls peer certValid`。peer 是演练邮件端观察的证书身份。
-- `data/responses.ndjson`。可用字段为 `id at mail recipient mx code`。code 为 accepted、timeout、temporary 或 confirmed，confirmed 为收件方的事后回证。
+- `data/attempts.ndjson`。可用字段为 `id at mail transport recipients`。transport 引用这次 SMTP 事务的连接观察，recipients 是这次提交的信封收件人。
+- `data/responses.ndjson`。可用字段为 `id at mail recipient mx code attempt`。code 为 accepted、timeout、temporary 或 confirmed，confirmed 为收件方的事后回证。attempt 是回证声明对应的事务编号。观察含可解析但不一定匹配的声明。
 
 `src/data.mjs` 提供按来源读取原始对象的入口，`data/format.json` 保存导出字段和引用的对应关系。
