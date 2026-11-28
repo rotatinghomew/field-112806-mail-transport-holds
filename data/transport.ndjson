@@ -1,0 +1,6 @@
+{"id":"k1","at":4,"mx":"mx1.hotel.test","tls":true,"peer":"mx1.hotel.test","certValid":true}
+{"id":"k2","at":5,"mx":"mx2.hotel.test","tls":false,"peer":null,"certValid":false}
+{"id":"k3","at":7,"mx":"mx.college.test","tls":true,"peer":"mx.other.test","certValid":true}
+{"id":"k4","at":8,"mx":"mx.school.test","tls":false,"peer":null,"certValid":false}
+{"id":"k5","at":18,"mx":"mx2.hotel.test","tls":true,"peer":"mx2.hotel.test","certValid":true}
+{"id":"k6","at":20,"mx":"mx.college.test","tls":true,"peer":"mx.college.test","certValid":true}

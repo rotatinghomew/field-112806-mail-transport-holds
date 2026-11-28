@@ -1,0 +1,5 @@
+{"id":"d1","at":0,"domain":"hotel.test","mx":"mx1.hotel.test","preference":10}
+{"id":"d2","at":0,"domain":"hotel.test","mx":"mx2.hotel.test","preference":20}
+{"id":"d3","at":3,"domain":"college.test","mx":"mx.college.test","preference":10}
+{"id":"d4","at":4,"domain":"school.test","mx":"mx.school.test","preference":10}
+{"id":"d5","at":15,"domain":"hotel.test","mx":"mx2.hotel.test","preference":5}

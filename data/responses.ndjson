@@ -1,0 +1,5 @@
+{"id":"s1","at":8,"mail":"dispatch","recipient":"first@hotel.test","mx":"mx1.hotel.test","code":"accepted"}
+{"id":"s2","at":9,"mail":"dispatch","recipient":"third@hotel.test","mx":"mx1.hotel.test","code":"timeout"}
+{"id":"s3","at":10,"mail":"stock","recipient":"lab@school.test","mx":"mx.school.test","code":"accepted"}
+{"id":"s4","at":17,"mail":"dispatch","recipient":"third@hotel.test","mx":"mx1.hotel.test","code":"confirmed"}
+{"id":"s5","at":22,"mail":"dispatch","recipient":"second@college.test","mx":"mx.college.test","code":"temporary"}

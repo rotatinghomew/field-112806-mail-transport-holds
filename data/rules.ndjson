@@ -1,0 +1,4 @@
+{"id":"h1","domain":"hotel.test","since":0,"protected":["private"],"allowed":["mx1.hotel.test","mx2.hotel.test"]}
+{"id":"h2","domain":"hotel.test","since":14,"protected":["private","routine"],"allowed":["mx2.hotel.test"]}
+{"id":"c1","domain":"college.test","since":0,"protected":["private"],"allowed":["mx.college.test"]}
+{"id":"s1","domain":"school.test","since":0,"protected":[],"allowed":["mx.school.test"]}

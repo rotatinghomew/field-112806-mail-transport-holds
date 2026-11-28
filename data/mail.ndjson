@@ -1,0 +1,2 @@
+{"id":"dispatch","class":"private","recipients":["first@hotel.test","second@college.test","third@hotel.test"]}
+{"id":"stock","class":"routine","recipients":["news@hotel.test","lab@school.test"]}

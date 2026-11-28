@@ -1,0 +1,58 @@
+{
+  "mail": {
+    "fields": [
+      "id",
+      "class",
+      "recipients"
+    ],
+    "references": []
+  },
+  "rules": {
+    "fields": [
+      "id",
+      "domain",
+      "since",
+      "protected",
+      "allowed"
+    ],
+    "references": []
+  },
+  "dns": {
+    "fields": [
+      "id",
+      "at",
+      "domain",
+      "mx",
+      "preference"
+    ],
+    "references": []
+  },
+  "transport": {
+    "fields": [
+      "id",
+      "at",
+      "mx",
+      "tls",
+      "peer",
+      "certValid"
+    ],
+    "references": []
+  },
+  "responses": {
+    "fields": [
+      "id",
+      "at",
+      "mail",
+      "recipient",
+      "mx",
+      "code"
+    ],
+    "references": [
+      [
+        "mail",
+        "mail",
+        false
+      ]
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "mail-transport-holds",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.23.4"
+  },
+  "scripts": {
+    "data": "node src/data.mjs",
+    "test": "node --test"
+  }
+}
