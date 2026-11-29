@@ -8,6 +8,13 @@
   },
   "scripts": {
     "data": "node src/data.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "deliver": "node src/cli.mjs run",
+    "envelopes": "node src/cli.mjs envelopes",
+    "audit": "node src/cli.mjs audit",
+    "simulate": "node src/cli.mjs simulate",
+    "add-mail": "node src/cli.mjs add-mail",
+    "receipt": "node src/cli.mjs receipt",
+    "review": "node src/cli.mjs review"
   }
 }
